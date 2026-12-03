@@ -2,6 +2,11 @@ package llm
 
 import "fmt"
 
+// maxErrorBody caps how much of an error response an adapter reads into
+// APIError.Body. A misbehaving server (or proxy) can return megabytes of HTML;
+// the first few KB are enough to see what went wrong.
+const maxErrorBody = 4 << 10 // 4 KiB
+
 // APIError is returned by every Provider when the model API answers with a
 // non-200 HTTP status. Callers branch on it with errors.As, never by matching
 // the error string:
