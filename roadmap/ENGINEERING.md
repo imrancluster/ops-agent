@@ -75,4 +75,5 @@ internal/memory  → depends on llm (for llm.Message)
 - [ ] Every exported identifier has a doc comment that explains *why*, not just *what*.
 - [ ] `CLAUDE.md` / an ADR is updated if the architecture or a decision changed.
 - [ ] There is one Conventional Commit for the task.
-- [ ] You can explain the code in your own words, without reading it.
+- [ ] `notes/mNN.md` has the task walkthrough (what, why, concepts, Remember list, Test it yourself commands).
+- [ ] You reviewed the code and can explain the main idea in your own words.

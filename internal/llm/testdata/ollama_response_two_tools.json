@@ -1,0 +1,21 @@
+{
+  "model": "qwen3:14b",
+  "created_at": "2026-11-29T04:00:00.000000Z",
+  "message": {
+    "role": "assistant",
+    "content": "",
+    "thinking": "The user wants the time and the alerts. I'll call both tools.",
+    "tool_calls": [
+      {"id": "call_k1", "function": {"index": 0, "name": "get_current_time", "arguments": {"timezone": "Asia/Dhaka"}}},
+      {"function": {"index": 1, "name": "list_alerts", "arguments": {}}}
+    ]
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4120000000,
+  "load_duration": 35000000,
+  "prompt_eval_count": 180,
+  "prompt_eval_duration": 900000000,
+  "eval_count": 40,
+  "eval_duration": 3100000000
+}
