@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project state
 
-This repo is an early scaffold for **Ops Agent**, a framework-free AI agent written in Go. Right now it holds only `go.mod` (module `github.com/imrancluster/ops-agent`, `go 1.27.4`), empty package directories (`cmd/agent`, `internal/{agent,llm,tools,memory}`), and `GO-AI-AGENT.md`.
+This repo is **Ops Agent**, a framework-free AI agent written in Go (module `github.com/imrancluster/ops-agent`, `go 1.27.4`). M00 (foundations) and M01 (`internal/llm`: neutral types, `APIError`, the Ollama adapter, `cmd/hello`) are done. The other packages are still empty. `roadmap/README.md` has the current status. The design spec is `GO-AI-AGENT.md`.
 
 `GO-AI-AGENT.md` (written in Bangla) is the design spec and step-by-step build guide. It contains reference code for each package. When you implement a step, read the matching section first. Two adjustments apply to its code:
 - Its imports use `github.com/<your-name>/ops-agent/...`. Use the real module path `github.com/imrancluster/ops-agent/...`.
@@ -15,12 +15,10 @@ Guide sections by step: §5 steps 1–3 (LLM types, tool registry, agent loop, `
 
 ## Roadmap and working mode
 
-The work follows `roadmap/` (`README.md` is the index, `ENGINEERING.md` holds the standards and Definition of Done, and `NN-*.md` has one file per milestone). The repo owner is learning agent engineering with basic Go experience, so we work in **pair mode**:
-- Claude scaffolds what each task lists under "Claude scaffolds": types, interfaces, signatures with `// TODO(you):` markers, and **failing tests**.
-- The owner implements what the task lists under "You implement".
-- Claude then reviews like a senior engineer and explains the concepts.
-
-Do not implement the "You implement" parts unless asked. When a milestone meets its Definition of Done, update its status in `roadmap/README.md`.
+The work follows `roadmap/` (`README.md` is the index, `ENGINEERING.md` holds the standards and Definition of Done, and `NN-*.md` has one file per milestone). The repo owner is learning agent engineering with basic Go experience. Since M01 task 3 we work in **build-and-review mode** (see `roadmap/README.md`, "How we work"):
+- Claude implements the whole task, both the "Claude scaffolds" and the "You implement" parts, with tests, until `make check` is green.
+- Claude writes a walkthrough in `notes/mNN.md`: the files changed, what each part does and why, the Go and agent concepts it uses, and a short "Remember" list.
+- Claude makes one Conventional Commit per task, then stops. The owner reviews the code and says when to start the next task. Don't start the next task without being asked. When a milestone meets its Definition of Done, update its status in `roadmap/README.md`.
 
 ## Commands
 
