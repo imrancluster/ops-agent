@@ -10,8 +10,8 @@ For every task:
 
 1. **You start it:** say **"Start M02 task 1"** or just **"next task"**.
 2. **Claude builds it:** both the "Claude scaffolds" and the "You implement" parts of the milestone file, plus tests, until `make check` is green. Claude reads the matching guide section first.
-3. **Claude explains it** in `notes/mNN.md`: the files changed, what each part does and why it's designed that way, the Go and agent concepts it uses, and a short **Remember** list.
-4. **You review:** read the code and the notes, then ask questions or request changes.
+3. **Claude explains it** in `notes/mNN.md`: the files changed, what each part does and why it's designed that way, the Go and agent concepts it uses, a short **Remember** list, and a **Test it yourself** section with copy-paste commands and the expected output.
+4. **You review:** read the code and the notes, run the **Test it yourself** commands to see the feature working, then ask questions or request changes.
 5. **Claude commits** one Conventional Commit per task (with your trailer). After you approve, move on to the next task.
 6. At the end of a milestone, Claude answers its **Check yourself** questions in the notes. Try answering them yourself before you read Claude's answers.
 

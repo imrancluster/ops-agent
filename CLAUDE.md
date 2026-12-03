@@ -17,7 +17,7 @@ Guide sections by step: §5 steps 1–3 (LLM types, tool registry, agent loop, `
 
 The work follows `roadmap/` (`README.md` is the index, `ENGINEERING.md` holds the standards and Definition of Done, and `NN-*.md` has one file per milestone). The repo owner is learning agent engineering with basic Go experience. Since M01 task 3 we work in **build-and-review mode** (see `roadmap/README.md`, "How we work"):
 - Claude implements the whole task, both the "Claude scaffolds" and the "You implement" parts, with tests, until `make check` is green.
-- Claude writes a walkthrough in `notes/mNN.md`: the files changed, what each part does and why, the Go and agent concepts it uses, and a short "Remember" list.
+- Claude writes a walkthrough in `notes/mNN.md`: the files changed, what each part does and why, the Go and agent concepts it uses, a short "Remember" list, and a "Test it yourself" section (copy-paste commands such as `go test ./... -run X -v` and `go run ./cmd/...`, the expected output, and one failure case to try). Repeat those commands in the chat summary.
 - Claude makes one Conventional Commit per task, then stops. The owner reviews the code and says when to start the next task. Don't start the next task without being asked. When a milestone meets its Definition of Done, update its status in `roadmap/README.md`.
 
 ## Commands
